@@ -135,12 +135,6 @@ export function ProjectModal({ projectIndex, onClose, onNavigate }: ProjectModal
             >
               {/* Imagem limpa (sem borda branca) */}
               <div className="space-y-4">
-                <div className="pr-12">
-                  <span className="inline-flex items-center rounded-full bg-white/60 backdrop-blur-md border border-white/80 px-3 py-1 text-xs font-semibold text-ink-muted">
-                    {project.eyebrow}
-                  </span>
-                </div>
-
                 <div className="rounded-2xl overflow-hidden shadow-md">
                   <AnimatePresence mode="wait" initial={false}>
                     <motion.div
@@ -174,7 +168,7 @@ export function ProjectModal({ projectIndex, onClose, onNavigate }: ProjectModal
                   transition={{ duration: 0.2, ease: EASE_SMOOTH }}
                   className="space-y-6"
                 >
-                  {/* Título + Meta + Tags */}
+                  {/* Título + Meta + Tecnologias */}
                   <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-black/[0.06]">
                     <div className="space-y-1">
                       <h2
@@ -188,12 +182,14 @@ export function ProjectModal({ projectIndex, onClose, onNavigate }: ProjectModal
                       </p>
                     </div>
 
-                    <div className="flex flex-wrap gap-2">
+                    {/* Tecnologias sem visual de botão */}
+                    <div className="flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-mono text-ink-muted">
                       {project.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="rounded-full bg-white/55 backdrop-blur-md border border-white/80 px-3 py-1 text-xs font-medium text-ink"
-                        >
+                        <span key={tag} className="inline-flex items-center gap-1.5">
+                          <span
+                            aria-hidden="true"
+                            className="w-1.5 h-1.5 rounded-full bg-vibrant-purple/60"
+                          />
                           {tag}
                         </span>
                       ))}

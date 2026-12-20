@@ -5,6 +5,8 @@ import mattplayImg from "../assets/images/project-mattplay.jpg";
 import mattplayLogo from "../assets/images/projects-logo/logomattplay.svg";
 import alertaRiskImg from "../assets/images/project-alertaRisk.jpg";
 import alertaRiskLogo from "../assets/images/projects-logo/logoAlertaRisk.svg";
+import fotoPerfil from '../assets/images/matt_portrait_1797713053515.jpg';
+
 
 export type SectionId = "inicio" | "projetos" | "sobre" | "stack" | "contato";
 
@@ -87,8 +89,8 @@ export const PROFILE = {
     alt: "Avatar ilustrado de Matheus Alves",
   },
   portrait: {
-    src: "https://lh3.googleusercontent.com/aida/ALJJyrBU5dhXVfrmPh8Ea5PmPMsYV4vTPQi5Krf9vOvZduV-gRsGPXrFEtcPgHZvY4PzMaNMB6v5WLnIe7VHhwzKpVyOs6Z672NXYhUUfMsNB1udUqqsmF801pPyXBiNnxUB5rj2r3WctsYDKfMKQnQhM3fZpz349nvWmTSv-O_UVwVVkYTTp3AoeyJtfXWjkyI7MOpW7BUFnGhzqDcObUv6T3xRxaxtPzDtdiaRo8v8A0jNfLKkQG-R",
-    fallback: "/src/assets/images/matt_portrait_1797713053515.jpg",
+    src: fotoPerfil,
+    fallback: fotoPerfil,
     alt: "Retrato editorial de Matheus Alves",
   },
 } as const;

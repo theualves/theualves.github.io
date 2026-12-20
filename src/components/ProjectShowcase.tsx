@@ -220,12 +220,14 @@ export function ProjectShowcase({
                       </p>
                     </div>
 
-                    <div className="flex flex-wrap justify-center lg:justify-start gap-2">
+                    {/* Tecnologias sem visual de botão */}
+                    <div className="flex flex-wrap justify-center lg:justify-start gap-x-4 gap-y-1.5 text-xs font-mono text-ink-muted">
                       {project.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="rounded-full bg-white/50 backdrop-blur-md border border-white/75 shadow-[inset_0_1px_0_rgba(255,255,255,0.85)] px-3 py-1 text-xs font-medium text-ink"
-                        >
+                        <span key={tag} className="inline-flex items-center gap-1.5">
+                          <span
+                            aria-hidden="true"
+                            className="w-1.5 h-1.5 rounded-full bg-vibrant-purple/60"
+                          />
                           {tag}
                         </span>
                       ))}
