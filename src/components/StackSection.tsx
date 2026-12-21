@@ -48,7 +48,7 @@ export function StackSection() {
           <div
             role="group"
             aria-label="Filtrar tecnologias"
-            className="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-full bg-white border border-black/[0.06] shadow-sm self-start md:self-auto"
+            className="flex flex-nowrap items-center gap-2 md:gap-1 -mx-5 px-5 sm:-mx-8 sm:px-8 md:mx-0 md:p-1.5 md:rounded-full md:bg-white md:border md:border-black/[0.06] md:shadow-sm overflow-x-auto touch-pan-x overscroll-x-contain [-webkit-overflow-scrolling:touch] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:self-auto"
           >
             {STACK_FILTERS.map((filter) => {
               const isSelected = activeFilter === filter.id;
@@ -58,8 +58,10 @@ export function StackSection() {
                   type="button"
                   aria-pressed={isSelected}
                   onClick={() => handleFilterChange(filter.id)}
-                  className={`relative rounded-full px-4 py-1.5 text-xs transition-colors whitespace-nowrap shrink-0 ${
-                    isSelected ? 'font-semibold text-white' : 'font-medium text-ink-muted hover:text-ink'
+                  className={`relative rounded-full px-4 py-2 md:py-1.5 text-xs transition-colors whitespace-nowrap shrink-0 ${
+                    isSelected
+                      ? 'font-semibold text-white'
+                      : 'font-medium text-ink-muted hover:text-ink bg-white md:bg-transparent border border-black/[0.06] md:border-0 shadow-sm md:shadow-none'
                   }`}
                 >
                   {isSelected && (
